@@ -1,0 +1,6 @@
+{
+  "name": "GST Seekhlo",
+  "description": "Risk-free Indian GST Simulation & Practice Portal for students, CA aspirants, accountants, and beginners using dummy GSTINs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
